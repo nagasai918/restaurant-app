@@ -1,0 +1,296 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background: #fff;
+}
+
+button {
+  font-family: inherit;
+}
+
+.restaurant-app {
+  min-height: 100vh;
+}
+
+.top-bar {
+  height: 70px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.orders {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #333;
+  font-size: 14px;
+}
+
+.cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cart-symbol {
+  font-size: 25px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ff634f;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.category-tabs {
+  display: flex;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 0 8%;
+  border-bottom: 1px solid #e5e5e5;
+  scrollbar-width: none;
+}
+
+.category-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.category {
+  flex: 0 0 auto;
+  padding: 16px 20px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #333;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.category.active {
+  border-bottom-color: #e85b55;
+  color: #e85b55;
+  font-weight: 600;
+}
+
+.menu-list {
+  width: 84%;
+  margin: 0 auto;
+}
+
+.dish-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 175px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.dish-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.dish-type {
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid;
+  margin-bottom: 8px;
+}
+
+.dish-type span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.dish-type.veg {
+  border-color: #168a3b;
+}
+
+.dish-type.veg span {
+  background: #168a3b;
+}
+
+.dish-type.non-veg {
+  border-color: #d83232;
+}
+
+.dish-type.non-veg span {
+  background: #d83232;
+}
+
+.dish-info h2 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.price {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.description {
+  max-width: 700px;
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.customizations {
+  margin: 10px 0;
+  color: #e85b55;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.not-available {
+  margin: 12px 0 0;
+  color: #e85b55;
+  font-size: 12px;
+}
+
+.quantity-control {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #178a3b;
+}
+
+.quantity-control button {
+  width: 30px;
+  height: 26px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.quantity-control span {
+  min-width: 20px;
+  color: #fff;
+  text-align: center;
+  font-size: 13px;
+}
+
+.dish-side {
+  width: 130px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.calories {
+  margin: 0 0 8px;
+  color: #f39c00;
+  font-size: 12px;
+}
+
+.dish-image {
+  width: 110px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.status-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+@media screen and (max-width: 768px) {
+  .top-bar {
+    height: 60px;
+    padding: 0 16px;
+  }
+
+  .top-bar h1 {
+    font-size: 18px;
+  }
+
+  .orders > span {
+    display: none;
+  }
+
+  .category-tabs {
+    padding: 0 10px;
+  }
+
+  .category {
+    padding: 15px 16px;
+    font-size: 13px;
+  }
+
+  .menu-list {
+    width: 94%;
+  }
+
+  .dish-card {
+    min-height: 150px;
+    padding: 18px 0;
+  }
+
+  .dish-info h2 {
+    font-size: 15px;
+  }
+
+  .price {
+    font-size: 13px;
+  }
+
+  .description {
+    font-size: 11px;
+  }
+
+  .dish-side {
+    width: 95px;
+  }
+
+  .dish-image {
+    width: 85px;
+    height: 80px;
+  }
+
+  .calories {
+    font-size: 10px;
+  }
+}
